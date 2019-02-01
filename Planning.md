@@ -9,15 +9,20 @@
 
 ### On Deck
 
-- Open Source Development (repost) - Ryan - Jan #1
-- safetyGraphics -> CRAN - Jeremy - Jan #2
-- Spencer's PhUSE presentation - Spencer - Jan #3
+- Open Source Development (repost) - Ryan - Feb #1
+- safetyGraphics -> CRAN - Jeremy - Feb #2
+- Spencer's PhUSE presentation - Spencer - Feb #3
 
 ### Ideas for new posts
 
-- We do have ideas ... really we do ... 
+- CRANsearcher
+- Sankey Bar Charts (repost)
+- Intro to Webcharts (repost)
+- Paneled Bar Charts (repost)
 
 ### List of internal posts
 
 - Text Mining series
-- There are others ... 
+- Data Viz Catalogue in SAS (repost)
+
+There are others ... 
