@@ -15,10 +15,14 @@
 
 ### Ideas for new posts
 
-- CRANsearcher
-- Sankey Bar Charts (repost)
-- Intro to Webcharts (repost)
-- Paneled Bar Charts (repost)
+- CRANsearcher - Becca
+- Sankey Bar Charts (repost) - Shane
+- Intro to Webcharts (repost) - Jeremy
+- Paneled Bar Charts (repost) - Shane
+- CASI AAAAI Poster - Becca
+- USDA AAAAI Poster - Becca
+- Heat Map - Preston/Spencer
+- Query Overview - Preston/Spencer
 
 ### List of internal posts
 
