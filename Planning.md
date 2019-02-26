@@ -9,8 +9,6 @@
 
 ### On Deck
 
-- Open Source Development (repost) - Ryan - Feb #1
-- safetyGraphics -> CRAN - Jeremy - Feb #2
 - Spencer's PhUSE presentation - Spencer - Feb #3
 
 ### Ideas for new posts
