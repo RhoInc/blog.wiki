@@ -9,13 +9,14 @@
 
 ### On Deck
 
-- Spencer's PhUSE presentation - Spencer - Feb #3
+- Intro to Webcharts (repost) - Jeremy Mar #3
+- CRANsearcher - Becca - Mar #2
+- Spencer's PhUSE presentation - Spencer - Mar #1
+
 
 ### Ideas for new posts
 
-- CRANsearcher - Becca
 - Sankey Bar Charts (repost) - Shane
-- Intro to Webcharts (repost) - Jeremy
 - Paneled Bar Charts (repost) - Shane
 - CASI AAAAI Poster - Becca
 - USDA AAAAI Poster - Becca
