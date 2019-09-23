@@ -1,0 +1,1 @@
+Installing Jekyll requires installation of Ruby. To install Ruby on windows navigate [here](https://rubyinstaller.org/downloads/) and click on the latest Ruby+Devkit download at the top of the left-hand menu. Follow the prompts for a quick and easy install. Instructions to install Jekyll from here can be found on the main readme page.
